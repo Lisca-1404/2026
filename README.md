@@ -1,34 +1,28 @@
-# QA Project - Gestión de Adjuntos SUPRA (Integración SAP)
+# QA Project - Gestión de Adjuntos SUPRA (SAP)
 
-## Descripción
-Proyecto de aseguramiento de calidad basado en un requerimiento real para la gestión de archivos adjuntos en solicitudes de cotización, incluyendo su integración con SAP.
+## 💼 Contexto
+Proyecto basado en un requerimiento real enfocado en la gestión de archivos adjuntos dentro de solicitudes de cotización.
 
-## Objetivo
-Validar que el sistema permita gestionar correctamente un archivo adjunto en formato PDF bajo diferentes escenarios de negocio.
+## 🎯 Objetivo
+Validar la correcta carga, control, visualización y envío de archivos PDF, incluyendo integración con SAP.
 
-## Alcance
-- Carga, visualización y descarga de archivos
+## 🧪 Alcance de pruebas
 - Validación de formato PDF
-- Manejo de versiones
-- Visibilidad por roles
-- Integración con SAP (SOLPED)
+- Restricción de un solo archivo
+- Reglas de negocio por tipo de solicitud
+- Flujo con múltiples compradores
+- Integración con SAP
 
-## Metodología
-- Análisis de requerimientos
-- Diseño de casos de prueba
-- Ejecución de pruebas funcionales
+## 📂 Contenido
+- Requerimiento funcional (RF01)
+- Estrategia de pruebas
+- Plan de pruebas
+- Casos de prueba (Excel)
+- Matriz de trazabilidad
 - Reporte de defectos
 
-## Entregables
-- Casos de prueba
-- Plan de pruebas
-- Reporte de bugs
-- Evidencias
+## 🤖 Automatización
+Preparado para automatización con Playwright
 
-## Herramientas
-- Excel
-- Pruebas manuales
-- Documentación QA
-
-## Autor
+## 👩‍💻 Autor
 Lisbeth Molinares
