@@ -1,17 +1,22 @@
 |PLANTILLA DE REQUISITOS DEL PROYECTO                                                              |
+|----------|---------------|---------------|-----------------|-----------------------|
 |PETROMIL S.A.S| NOMBRE DEL PROYECTO|	Solcom|TELÉFONO|	3045726334	|
-|NOMBRE|	Eddy Antequera|	DOMICILIO|	Cra 53 #82-86 – Ocean Tower| CORREO ELECTRÓNICO|	Eddy   |	
+|NOMBRE|	Eddy Antequera|	DOMICILIO|	Cra 53 #82-86 – Ocean Tower| CORREO ELECTRÓNICO|	Eddy       |	
 |FECHA|	2026-14-04|	AUTOR|	Carlos Cruz|
 |--------------------------------------------------------------------------------------------------|			
 |SEGUIMIENTO DE DOCUMENTOS                                                                         |
+|-------------|----------------------|---------------------|---------------------------------------|
 |VERSIÓN |	EDICIONES COMPLETADAS POR|	FECHA     |	DESCRIPCIÓN DE EDICIÓN                         |
-|1.0	 |  Carlos Cruz              |	2025-11-30|	Inicialización de documentación de necesidades |
+|1.0	 |  Carlos Cruz              |	2025-11-30|	Inicialización de documentación de necesidades   |
 |--------------------------------------------------------------------------------------------------| 		 	 
 |--------------------------------------------------------------------------------------------------|			
 |Gestión de adjuntos en solicitud (SUPRA) – Solcom|
-|Se requiere habilitar en Solcom la funcionalidad para gestionar un archivo adjunto a nivel SUPRA de la solicitud de cotización, el cual será el documento base del proceso.|
-|Actualmente, las solicitudes no cuentan con un documento estructurado único, lo que genera inconsistencias en la información enviada a compradores y proveedores. Con esta| |mejora se busca estandarizar la información, mejorar la trazabilidad del proceso y asegurar la correcta comunicación entre los actores involucrados.|
-|--------------------------------------------------------------------------------------------------|
+|Se requiere habilitar en Solcom la funcionalidad para gestionar un archivo adjunto a nivel SUPRA  |
+|de la solicitud de cotización, el cual será el documento base del proceso.|
+|Actualmente, las solicitudes no cuentan con un documento estructurado único, lo que genera |
+|inconsistencias en la información enviada a compradores y proveedores. Con esta| |mejora se busca |
+|estandarizar la información, mejorar la trazabilidad del proceso y asegurar la correcta |
+|comunicación entre los actores involucrados.|
 |--------------------------------------------------------------------------------------------------|
 |-----------------------------REQUISITOS FUNCIONALES-----------------------------------------------|
 |--------------------------------------------------------------------------------------------------|
